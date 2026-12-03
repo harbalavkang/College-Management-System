@@ -1,0 +1,18 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+# Environment variables and passwords
+.env
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+.venv/
+
+# IDE files
+.vscode/

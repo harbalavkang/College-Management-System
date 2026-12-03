@@ -1,0 +1,4 @@
+{% extends "base.html" %}{% block title %}Sign in · CampusCore{% endblock %}{% block content %}
+<section class="login-card"><div class="brand dark">Campus<span>Core</span></div><p class="eyebrow">COLLEGE MANAGEMENT PLATFORM</p><h1>Welcome back</h1><p class="muted">Sign in to manage your campus operations.</p>
+<form method="post"><label>Username</label><input name="username" required autofocus placeholder="admin"><label>Password</label><input type="password" name="password" required placeholder="Your password"><button class="btn primary full">Sign in</button></form>
+<div class="demo-note"><b>First-time login</b><br>Username: <code>admin</code><br>Password: <code>Admin@123</code><br><small>Change this password after your first login.</small></div></section>{% endblock %}

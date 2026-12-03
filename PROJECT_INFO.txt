@@ -1,0 +1,4 @@
+CampusCore - College Management System
+Stack: Flask + MySQL 8 + HTML/CSS/JavaScript
+Run: see README.md
+Local URL: http://127.0.0.1:5000
